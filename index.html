@@ -191,7 +191,9 @@ p+p{margin-top:12px}
 .gift-card .dots{margin:16px 0 24px;font-size:17px}
 .cover-wrap{position:relative}
 .cover{border-radius:22px;overflow:hidden;border:5px solid #d9d8de;transform:rotate(3deg);box-shadow:0 30px 70px rgba(0,0,0,.6);aspect-ratio:16/9;background:#222}
-.cover img{width:100%;height:100%;object-fit:cover}
+.cover{position:relative}.cover img{width:100%;height:100%;object-fit:cover}
+.cover .play{position:absolute;left:50%;top:50%;width:76px;height:76px;margin:-38px 0 0 -38px;border-radius:50%;background:linear-gradient(135deg,#f6926c,#e8552f);box-shadow:0 10px 34px rgba(232,85,47,.55),0 0 0 8px rgba(255,255,255,.12)}
+.cover .play::after{content:"";position:absolute;left:31px;top:24px;border-style:solid;border-width:14px 0 14px 22px;border-color:transparent transparent transparent #fff}
 .g3d{position:absolute;pointer-events:none;z-index:2}
 .cover-wrap .g1{width:32%;right:-9%;bottom:-36%;transform:rotate(-8deg)}
 .cover-wrap .g3{width:32%;right:-10%;top:-34%}
@@ -312,7 +314,7 @@ footer a{color:var(--text2);text-decoration:none}
       <p class="lead">За три дня до старта у Назара навсегда забанили Профи — 80 отзывов, три года работы. Теперь он набирает только с Авито, с нуля. Фёдор идёт с Профи и Авито. <b>Две недели, один предмет: кто прибавит больше?</b></p>
       <div class="cta">
         <a class="btn" data-bot="x" data-btn="hero_main" href="#"><i class="gi"></i>Забрать подарок и войти</a>
-        <div class="note"><i class="gi"></i>Мини-гайд по пробным урокам — сразу после входа</div>
+        <div class="note"><i class="gi"></i>Видео-урок по пробным — сразу после входа</div>
       </div>
     </div>
     <div class="poster" id="poster">
@@ -358,16 +360,16 @@ footer a{color:var(--text2);text-decoration:none}
     <div class="card gift-card">
       <div>
         <span class="pill gift"><i class="gi"></i>Подарок за вход</span>
-        <h2>Мини-гайд «Пробный урок — ключ к сердцу ученика»</h2>
+        <h2>Видео-урок «Структура продающего пробного»</h2>
         <ul class="dots">
-          <li>Идеи пробных от Степана, Никиты и Алины</li>
-          <li>Вау-эффекты, которые ученик запоминает</li>
-          <li>Фишки, которые помогают довести до оплаты</li>
+          <li>Из каких шагов состоит пробный, после которого покупают</li>
+          <li>Где показать вау-эффект и как подвести к оплате</li>
+          <li>Смотришь прямо в Телеграме, сразу после входа</li>
         </ul>
         <a class="btn" data-bot="x" data-btn="gift" href="#"><i class="gi"></i>Забрать подарок</a>
       </div>
       <div class="cover-wrap">
-        <div class="cover"><img src="img/cover.webp" width="760" height="428" loading="lazy" alt="Обложка гайда «Пробный урок — ключ к сердцу ученика»"></div>
+        <div class="cover"><img src="img/cover.webp" width="760" height="428" loading="lazy" alt="Видео-урок «Структура продающего пробного»"></div>
         <img class="g3d g1" src="img/g1.webp" width="220" height="258" loading="lazy" alt="">
         <img class="g3d g3" src="img/g3.webp" width="220" height="199" loading="lazy" alt="">
       </div>
